@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "3.6",
+  "versionCode": 17,
+  "versionName": "3.7",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/adzn-releases/main/adzn.apk",
-  "releaseNotes": "Novedades de ADZN v3.6:\n• Añadidos canales públicos oficiales de Suiza (SRF zwei, RTS 2 y RSI LA 2) en partidos de Champions/Europa League y Teledeporte (RTVE Play) en LaLiga.\n• Selector de canal con un solo clic y reproducción directa en pantalla completa sin cerrar tu VPN."
+  "releaseNotes": "Novedades de ADZN v3.7:\n• Nueva sección 'Mi Lista IPTV / M3U Personal' en Configuración (🛡️ Apps Requeridas): pega tu propia URL .m3u / .m3u8 y ADZN emparejará automáticamente tus canales con cada partido de la agenda.\n• Reproducción directa en pantalla completa con ExoPlayer nativo."
 }
