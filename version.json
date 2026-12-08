@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "3.8",
+  "versionCode": 19,
+  "versionName": "3.9",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/adzn-releases/main/adzn.apk",
-  "releaseNotes": "Novedades de ADZN v3.8:\n• Soporte nativo para Xtream Codes (Servidor + Usuario + Contraseña) en Configuración (🛡️ Apps Requeridas), conectado directamente con la agenda deportiva y ExoPlayer."
+  "releaseNotes": "Novedades de ADZN v3.9:\n• Corregido error de reproducción (Source error) en streams IPTV/M3U usando DataSource HTTP directo con redirecciones cruzadas.\n• Verificación real de bytes de vídeo en '⚡ AUTO: Buscar señal activa' para abrir únicamente canales que estén emitiendo."
 }
