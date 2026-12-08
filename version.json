@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "3.4",
+  "versionCode": 15,
+  "versionName": "3.5",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/adzn-releases/main/adzn.apk",
-  "releaseNotes": "Novedades de ADZN v3.4:\n• Eliminado el fallo que mostraba un único evento 'Eventos desde mapa de canales'.\n• Añadida fuente real de partidos (ESPN) para LaLiga, Champions, Premier, Serie A, Bundesliga y F1 cuando las agendas web están caídas.\n• Búsqueda de repeticiones mejorada en catálogo local y Dailymotion."
+  "releaseNotes": "Novedades de ADZN v3.5:\n• Corregida la consulta a la API de ESPN (el rango de fechas devolvía HTTP 400): ahora muestra todos los partidos reales de Champions League, LaLiga, Premier, Serie A, Bundesliga, Ligue 1 y F1 en orden Local vs Visitante y estado EN DIRECTO."
 }
