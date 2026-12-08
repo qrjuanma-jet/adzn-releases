@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "3.7",
+  "versionCode": 18,
+  "versionName": "3.8",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/adzn-releases/main/adzn.apk",
-  "releaseNotes": "Novedades de ADZN v3.7:\n• Nueva sección 'Mi Lista IPTV / M3U Personal' en Configuración (🛡️ Apps Requeridas): pega tu propia URL .m3u / .m3u8 y ADZN emparejará automáticamente tus canales con cada partido de la agenda.\n• Reproducción directa en pantalla completa con ExoPlayer nativo."
+  "releaseNotes": "Novedades de ADZN v3.8:\n• Soporte nativo para Xtream Codes (Servidor + Usuario + Contraseña) en Configuración (🛡️ Apps Requeridas), conectado directamente con la agenda deportiva y ExoPlayer."
 }
