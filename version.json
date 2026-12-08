@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "3.2",
+  "versionCode": 13,
+  "versionName": "3.3",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/adzn-releases/main/adzn.apk",
-  "releaseNotes": "Novedades de ADZN v3.2:\n• Sistema de actualizaciones OTA integrado."
+  "releaseNotes": "Novedades de ADZN v3.3:\n• Búsqueda de repeticiones corregida: ahora busca sin distinguir acentos en todo el catálogo local y en Dailymotion HD.\n• Restaurados todos los textos deportivos originales de ADZN y reducida la APK a tamaño ligero (~28 MB)."
 }
