@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "3.5",
+  "versionCode": 16,
+  "versionName": "3.6",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/adzn-releases/main/adzn.apk",
-  "releaseNotes": "Novedades de ADZN v3.5:\n• Corregida la consulta a la API de ESPN (el rango de fechas devolvía HTTP 400): ahora muestra todos los partidos reales de Champions League, LaLiga, Premier, Serie A, Bundesliga, Ligue 1 y F1 en orden Local vs Visitante y estado EN DIRECTO."
+  "releaseNotes": "Novedades de ADZN v3.6:\n• Añadidos canales públicos oficiales de Suiza (SRF zwei, RTS 2 y RSI LA 2) en partidos de Champions/Europa League y Teledeporte (RTVE Play) en LaLiga.\n• Selector de canal con un solo clic y reproducción directa en pantalla completa sin cerrar tu VPN."
 }
