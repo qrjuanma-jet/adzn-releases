@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "3.10",
+  "versionCode": 21,
+  "versionName": "3.11",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/adzn-releases/main/adzn.apk",
-  "releaseNotes": "Novedades de ADZN v3.10:\n• Añadido interruptor de VPN Integrado (Cloudflare WARP / WireGuard) en Configuración (🛡️ Apps Requeridas) para activar o desactivar el túnel VPN directamente desde la app."
+  "releaseNotes": "Novedades de ADZN v3.11:\n• Añadido botón '⏻ APAGAR ADZN (FORZAR DETENCIÓN)' en Configuración (🛡️ Apps Requeridas) para detener el VPN/audio en segundo plano y cerrar completamente el proceso de la app."
 }
